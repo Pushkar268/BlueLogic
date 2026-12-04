@@ -1,39 +1,14 @@
-# BlueLogic Digital (OPC) Pvt. Ltd
+# BlueLogic Digital Private Limited website
 
-Marketing website for BlueLogic Digital, an enterprise IT services partner
-(cloud & infrastructure, security & compliance, Microsoft cloud, networking,
-surveillance, data recovery, hosting, application development, digital
-signatures). Static site, no build step, no framework — deployed as-is via
-GitHub Pages.
+Static site: no build step and no outside scripts or fonts. Upload these files to any static host.
 
-## Structure
-```
-index.html          entry point
-css/
-  tokens.css         design tokens (color, type, spacing, motion)
-  base.css           reset + base typography
-  components.css     nav, buttons, cards, forms
-  sections.css        section layout + responsive rules
-  motion.css          reveal states + prefers-reduced-motion
-js/
-  network-canvas.js   hero background: lightweight canvas node network
-  main.js              nav, accordion, GSAP/ScrollTrigger/Lenis scroll storytelling
-assets/
-  images/              logo (full-res + optimized 256px for UI use)
-  icons/               favicons
-```
+Local preview: `npx http-server . -p 8080`
 
-## Local preview
-Any static file server works, e.g.:
-```
-npx http-server . -p 8080
-```
+Note: `deploy.sh` is from the old setup and pushes to `main`.
 
-## Deploy
-Make the deploy script executable and run it:
-```
-chmod +x deploy.sh
-./deploy.sh
-```
-
-Contact: info@bluelogicdigital.in
+Before going live
+- Confirm the legal company name and every claim on the page.
+- This package has no CNAME file. The old repository's CNAME points to bluelogicdigital.in,
+  which has expired, so remove it until you have a new domain.
+- No email address is shown. Add one once the new mailbox works.
+- The enquiry form opens WhatsApp to +91 98676 99331.
